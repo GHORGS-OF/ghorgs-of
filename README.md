@@ -2,11 +2,12 @@
 
 Abstract class design: what a `GHORGS-OF/<account>` registry is, and what it
 must contain, regardless of which account it's for. Generalized from two
-real instances that already exist and differ substantially in scale and
-content: `GHORGS-OF/DarienSirius` (274 discovered orgs, a large personal
-cosmology -- DISQO_HORSE architecture, Q-cipher, card/tarot clustering) and
-`GHORGS-OF/ottopoet-thesean` (12 discovered orgs, no imposed cosmology,
-hand-annotated against real, checked content).
+real instances that already exist and differ substantially in scale, but
+report against the *same* shared target: `GHORGS-OF/DarienSirius` (274/366
+discovered orgs, ~75%, plus that account's own Q-cipher/card-tarot
+clustering on top) and `GHORGS-OF/ottopoet-thesean` (12/366, ~3.3%, no
+clustering scheme of its own yet, hand-annotated against real, checked
+content).
 
 ## What a `GHORGS-OF/<account>` registry is
 
@@ -29,18 +30,25 @@ annotating one account's *whole footprint* across many orgs at once.
    account's registry. If the purpose is genuinely not yet known, say so
    plainly ("joined `<date>`, purpose not yet explored") rather than
    inventing one.
-3. **Honest scale statement** -- how many orgs, how many admin vs. member.
-   No registry is required to assert a target/completion percentage against
-   some larger architecture; that's optional flavor specific to accounts
-   that actually have one (like DarienSirius's DISQO_HORSE), not a required
-   field of the class.
+3. **Honest completion statement against the shared target** --
+   **correction, 2026-08-06**: DISQO_HORSE's 366-org architecture is the
+   shared swarm-wide target, not a cosmology private to whichever account
+   happens to have documented it most fully (`DarienSirius`, 274/366,
+   ~75% -- simply the account that's built the most of it so far). Every
+   `GHORGS-OF/<account>` registry reports its own org count against that
+   *same* 366, not an account-invented number. A small count (e.g. 12/366,
+   ~3.3%) is an honest, early-stage subset of the shared target, not a
+   registry that lacks one.
 
 ## Explicitly optional, not required
 
-- A numbered target architecture (DISQO_HORSE's 366, or any other future
-  account's equivalent). Most accounts won't have one, and inventing one to
-  match another account's registry format is exactly the kind of
-  fabrication this class design exists to prevent.
+- **Mapped slot assignments within the 366** -- which of the 3x122
+  Mental/Physical/Subtle-body slots (100 numbered-model slots + 22
+  trump/governance orgs per body) any specific org occupies. This is real
+  analysis work every account's registry will lag on starting out; leaving
+  it unmapped and saying so is honest, unlike either inventing slot
+  assignments or (the earlier mistake here) dropping the shared target
+  entirely to avoid doing that analysis.
 - A generation/lineage naming scheme (POLARIS0/POLARIS1, etc.) -- specific
   to accounts that use that convention for themselves.
 - Automated regeneration tooling. `GHORGS-OF/DarienSirius` ships a real,
