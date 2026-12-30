@@ -45,7 +45,16 @@ evidence. The receiving component governs acceptance. Current state, intended
 structure and experiments remain separate. Publication follows each destination's
 privacy and visibility policy.
 
-## Bodies and plans
+## Human instruction boundaries
+
+A body may contain human-controlled instruction surfaces that the agent layer
+cannot write. Enforce this through effective permissions; a convention asking
+agents to refrain from writing is insufficient. Registry maintenance must not
+escalate agent privileges across such a boundary. AWG51 is the deliberate
+human-controlled example in the DarienSirius reference. Record intended policy
+separately from evidence of actual repository-level permissions.
+
+## Experimental body composition
 
 The general system fixes no body size or plan count. Bodies can overlap; an
 organization can participate in several bodies. Accounts may develop
