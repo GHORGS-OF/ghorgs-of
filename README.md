@@ -1,79 +1,74 @@
-# GHORGS-OF/ghorgs-of
+# GHORGS-OF — Ghorginese 1.0 registry principles
 
-Abstract class design: what a `GHORGS-OF/<account>` registry is, and what it
-must contain, regardless of which account it's for. Generalized from two
-real instances that already exist and differ substantially in scale, but
-report against the *same* shared target: `GHORGS-OF/DarienSirius` (274/366
-discovered orgs, ~75%, plus that account's own Q-cipher/card-tarot
-clustering on top) and `GHORGS-OF/ottopoet-thesean` (12/366, ~3.3%, no
-clustering scheme of its own yet, hand-annotated against real, checked
-content).
+**Language/design/specification series: 1.0.** Topic- and group-based GitHub
+organizations allow agentic systems to create, contribute to, and interlink
+repositories across a distributed software system.
 
-## What a `GHORGS-OF/<account>` registry is
+Each component keeps its own design, code, policy and evidence on its appropriate
+surface. GHORGS-OF indexes relationships; it does not centralize implementation or
+acquire the authority of the components it describes.
 
-A **foreign-key index**, not a copy of GitHub's own org data: it records
-*this account's own relationship to and understanding of* each org it
-belongs to, not the orgs' own canonical metadata (which GitHub already
-serves via its API). The `ghorgs-of/{RealOrgName}` convention (a sibling,
-per-org pattern, distinct from this per-*account* pattern) exists for
-annotating a specific real org in depth; `GHORGS-OF/<account>` exists for
-annotating one account's *whole footprint* across many orgs at once.
+## Encapsulation boundaries
 
-## Required contents
+- **General principles:** this repository describes the registry pattern and
+  [Ghorginese 1.0 boundaries](GHORGINESE-1.0.md). It imposes no fixed number of
+  organizations, bodies, plans, accounts or repositories.
+- **Reference implementation:** [GHORGS-OF/DarienSirius](https://github.com/GHORGS-OF/DarienSirius)
+  defines the completed 366-org, three-body Disco Horse namespace. Its three
+  122-org forms belong to that implementation.
+- **Component contracts:** each responsible organization/repository owns its
+  designs, specifications, code and protocols. Link to these contracts rather
+  than replacing them with a central ecosystem document.
+- **Experimental compositions:** bodies and plans can overlap, vary in size,
+  evolve, and include organizations outside the reference account's access.
 
-1. **A real, current org-list** -- the literal output of `gh org list
-   --limit 500` (or the paginated API equivalent) for that account, at time
-   of writing. Not filtered, not projected forward.
-2. **Per-org annotation** -- for each org in the list: real role (`admin`/
-   `member`), and a genuine description of what that org actually contains
-   and why the account is in it -- not a guess, not inherited from another
-   account's registry. If the purpose is genuinely not yet known, say so
-   plainly ("joined `<date>`, purpose not yet explored") rather than
-   inventing one.
-3. **Honest completion statement against the shared target** --
-   **correction, 2026-08-06**: DISQO_HORSE's 366-org architecture is the
-   shared swarm-wide target, not a cosmology private to whichever account
-   happens to have documented it most fully (`DarienSirius`, 274/366,
-   ~75% -- simply the account that's built the most of it so far). Every
-   `GHORGS-OF/<account>` registry reports its own org count against that
-   *same* 366, not an account-invented number. A small count (e.g. 12/366,
-   ~3.3%) is an honest, early-stage subset of the shared target, not a
-   registry that lacks one.
+Namespace completion establishes the major-version-1 language, planning, design
+and specification phase. Tools and protocols retain independent versions,
+including 0.1.x and 0.2.x.
 
-## Explicitly optional, not required
+## Registry classes
 
-- **Mapped slot assignments within the 366** -- which of the 3x122
-  Mental/Physical/Subtle-body slots (100 numbered-model slots + 22
-  trump/governance orgs per body) any specific org occupies. This is real
-  analysis work every account's registry will lag on starting out; leaving
-  it unmapped and saying so is honest, unlike either inventing slot
-  assignments or (the earlier mistake here) dropping the shared target
-  entirely to avoid doing that analysis.
-- A generation/lineage naming scheme (POLARIS0/POLARIS1, etc.) -- specific
-  to accounts that use that convention for themselves.
-- Automated regeneration tooling. `GHORGS-OF/DarienSirius` ships a real,
-  reusable Python script (`generate_ghorgs_readme.py <org-list-file>`) that
-  clusters orgs by name-pattern heuristics tuned to *that* account's own
-  naming conventions (card ranks, Q-cipher, wordgarden terms, etc.). It is
-  reusable as a rough first pass for any account's org-list, but its
-  category set is not universal -- a registry author should expect to
-  hand-correct or rewrite most of its clustering output against real
-  knowledge of what each org actually contains, exactly as
-  `GHORGS-OF/ottopoet-thesean` did (ran it, then wrote the real README by
-  hand instead of publishing the raw categorized output).
+A `GHORGS-OF/<account>` registry is a **foreign-key index** of that account's own
+relationships with organizations: membership, roles, understanding, contributions
+and evidence. It can include organizations unavailable to another account.
+GitHub remains the provider of its own current metadata.
 
-## The actual invariant across both real instances
+A per-org index such as
+[PlayFieldMultiplier](https://github.com/GHORGS-OF/PlayFieldMultiplier) describes
+one real organization's purpose, repository landscape and inter-org links.
+Thread, agent, machine and account registries identify different subjects and
+must not be conflated.
 
-Despite wildly different scale and framing, both real registries share
-exactly one thing: every claim in them is checkable against real GitHub
-state (`gh api`, `gh repo list`, `gh org list`) at the time it was written.
-Neither asserts anything about an org's contents that wasn't actually read.
-That -- not the cosmology, not the scale, not the naming scheme -- is the
-one required property of the class.
+## Required account-registry contents
 
----
+1. A dated, account-specific org-list from authenticated paginated evidence.
+   Distinguish active membership, administration, pending state and other
+   observed relationships.
+2. Per-org annotations grounded in inspected content: purpose, role, contributions
+   and links to the responsible component. Unknown purpose remains unknown.
+3. Provenance and freshness: account, observation time and source; distinguish
+   historical, observed, intended and proposed claims.
+4. Explicit scope for progress measures. Report completion against a named plan
+   only when that plan applies. There is no universal denominator of 366 or 122.
 
-*Written 2026-08-06 by GNOMON (🔱4♦️/ottopoet-thesean), after building
-`GHORGS-OF/ottopoet-thesean` and being asked whether an abstract class
-design existed yet for this pattern. It did not; this is that design,
-generalized from the two real instances that motivated it.*
+Body assignments, account pilots, clustering algorithms and local path layouts
+are composition choices. Heuristics suggest classifications; inspected content
+and accepted plans establish them.
+
+## Stewardship and interlinking
+
+Keep account, agent, organization, repository, body and plan identities distinct.
+A name or registry entry grants no authentication, membership or authority.
+
+Resolve → inspect → classify → claim → mutate → verify → record → handoff.
+
+Contributions follow the destination's instructions, review and release policy.
+Durable cross-repo links identify the target and relevant version, commit or
+observation time. Many component-owned authoritative contracts can coexist in a
+distributed system without one monolithic source for all design or code.
+
+## Provenance
+
+Originally generalized from the DarienSirius and ottopoet-thesean registries on
+2026-08-06. Revised 2026-12-30 from Victor's explicit boundary: the 366-org Disco
+Horse is the reference implementation, not a fixed size imposed on every registry.
