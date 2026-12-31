@@ -26,7 +26,20 @@ Namespace completion establishes the major-version-1 language, planning, design
 and specification phase. Tools and protocols retain independent versions,
 including 0.1.x and 0.2.x.
 
-## Registry classes
+## Plurality, composition and participation
+
+Singular/plural coverage is a namespace variable. Collective association and
+relationship chains can express a concept without a directly pluralized org;
+humans can also register additional orgs to expand their namespace.
+
+- [Plurality and chains — working 1.0 design](PLURALITY-AND-CHAINS-1.0.md)
+- [Federated participation — proposed 1.0 procedures](PARTICIPATION-1.0.md)
+
+The chain design links to the existing component-owned COPSES contract. The
+participation proposal separates participant repositories in existing ghorgs
+from independently contributed orgs; no app/auth procedure is claimed validated.
+
+## Account and organization registry classes
 
 A `GHORGS-OF/<account>` registry is a **foreign-key index** of that account's own
 relationships with organizations: membership, roles, understanding, contributions

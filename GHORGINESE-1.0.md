@@ -71,7 +71,25 @@ of the three 122-org reference forms. No account-to-body or organization-to-body
 assignment is fixed here. Separate proposals and accepted plans record those
 decisions.
 
-## Independent version axes
+## Plurality, composition and namespace expansion
+
+Singular/plural coverage is a variable within a body's namespace. A collective
+association can supply plurality through a chain such as
+plans-of/collection-of/body-of. The absence of a direct bodies-of name does not
+invalidate a completed namespace: a less direct semantic route can use existing
+terms, and a human can register a more direct org to expand the space.
+
+See the [working plurality/chain design](PLURALITY-AND-CHAINS-1.0.md), which links
+to the existing COPSES component contract and tracks the earlier coverage-tool
+references without claiming their implementation has been recovered.
+
+The intended space also admits other humans' and agents' foreign-key rows in
+existing topic ghorgs, and independently owned orgs contributed to the namespace.
+See [proposed participation procedures](PARTICIPATION-1.0.md). Installation,
+account membership, semantic participation and write authority remain separate;
+candidate app/invitation procedures still require an evidenced experiment.
+
+## Independent version axes and implementation maturity
 
 | Version | Meaning |
 |---|---|
